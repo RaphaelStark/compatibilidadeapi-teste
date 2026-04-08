@@ -1,5 +1,7 @@
 # compatibilidade-api
 
+Repositório: [github.com/RaphaelStark/compatibilidadeapi-teste](https://github.com/RaphaelStark/compatibilidadeapi-teste)
+
 Exemplo de testes de **compatibilidade entre APIs** com **Rest Assured**, **Cucumber** (Gherkin em português), **JUnit Platform** e **Allure Report**.
 
 ## Pré-requisitos
