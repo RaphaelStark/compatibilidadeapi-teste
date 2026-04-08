@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Falhas de contrato",
+    "matchedStatuses": ["failed"]
+  },
+  {
+    "name": "Infraestrutura / rede",
+    "matchedStatuses": ["broken"]
+  },
+  {
+    "name": "Testes ignorados",
+    "matchedStatuses": ["skipped"]
+  }
+]

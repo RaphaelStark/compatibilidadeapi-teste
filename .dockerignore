@@ -1,0 +1,20 @@
+# Saídas locais (reproduzidas dentro do container)
+build/
+.gradle/
+
+# Git e IDE
+.git
+.gitignore
+.idea
+.vscode
+*.iml
+
+# Documentação e definições Docker (evita invalidar cache só por edição)
+README.md
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# SO
+.DS_Store
+Thumbs.db

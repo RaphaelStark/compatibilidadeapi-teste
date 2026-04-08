@@ -1,0 +1,11 @@
+# Execução portável: resultados em ./build; cache do Gradle no volume nomeado (usuário "gradle" da imagem oficial).
+services:
+  tests:
+    build: .
+    image: compatibilidade-api-tests:latest
+    volumes:
+      - ./build:/workspace/build
+      - gradle-home:/home/gradle/.gradle
+
+volumes:
+  gradle-home:
